@@ -1,0 +1,36 @@
+<Project Sdk="Uno.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0-android;net10.0-ios;net10.0-browserwasm;net10.0-desktop</TargetFrameworks>
+
+    <OutputType>Exe</OutputType>
+    <!-- ShaderBackdrop calls WebGPU through pointers -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <UnoSingleProject>true</UnoSingleProject>
+
+    <!-- Display name -->
+    <ApplicationTitle>SimpleCalculator</ApplicationTitle>
+    <!-- App Identifier -->
+    <ApplicationId>com.companyname.simplecalculator</ApplicationId>
+    <!-- Versions -->
+    <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <ApplicationVersion>1</ApplicationVersion>
+    <!-- Package Publisher -->
+    <ApplicationPublisher>SimpleCalculator</ApplicationPublisher>
+    <!-- Package Description -->
+    <Description>SimpleCalculator powered by Uno Platform.</Description>
+
+    <!--
+      UnoFeatures are used to quickly add and manage features enabled for your app.
+      https://aka.platform.uno/singleproject-features
+    -->
+    <UnoFeatures>
+      Material;
+      Toolkit;
+      Mvvm;
+      ThemeService;
+      Skia;
+      WebGpu;
+    </UnoFeatures>
+  </PropertyGroup>
+
+</Project>
